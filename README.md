@@ -1,2 +1,2 @@
 # My-Vinyloteka
-App for my vinyl disk
+App for my vinyl disks
